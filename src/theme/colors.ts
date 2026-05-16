@@ -1,0 +1,17 @@
+export const colors = {
+  bg: '#020617',
+  bg2: '#07111F',
+  card: '#08111F',
+  card2: '#0F172A',
+  border: '#183B66',
+  border2: '#1E3A5F',
+  primary: '#0284C7',
+  primary2: '#38BDF8',
+  primary3: '#60A5FA',
+  text: '#FFFFFF',
+  muted: '#94A3B8',
+  muted2: '#64748B',
+  danger: '#DC2626',
+  success: '#14532D',
+  warning: '#1E3A8A',
+};
